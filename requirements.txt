@@ -1,0 +1,5 @@
+azure-ai-projects>=1.0.0b7
+azure-ai-evaluation>=1.6.0
+azure-ai-agents>=1.0.0b5
+azure-identity>=1.19.0
+python-dotenv>=1.0.1
